@@ -1,9 +1,22 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { FiMenu, FiX, FiArrowRight } from "react-icons/fi";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 20);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
 
   const navTabs = [
     { tab: "Home", path: "/" },
@@ -20,7 +33,11 @@ const Navbar = () => {
   const closeMenu = () => setIsOpen(false);
 
   return (
-    <header className="w-full bg-white/60  border-b border-b-gray-200 shadow-sm fixed top-0 z-50">
+    <header
+      className={`w-full border-b border-b-gray-200 shadow-sm fixed top-0 z-50 transition-colors duration-300 ${
+        scrolled ? "bg-white" : "bg-transparent"
+      }`}
+    >
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-30">
           {/* Logo */}
@@ -74,7 +91,7 @@ const Navbar = () => {
 
         {/* Mobile Navigation */}
         <div
-          className={`md:hidden overflow-hidden transition-all duration-300 ease-in-out ${
+          className={`md:hidden overflow-hidden transition-all bg-white duration-300 ease-in-out ${
             isOpen ? "max-h-96 opacity-100 pb-5" : "max-h-0 opacity-0"
           }`}
         >
@@ -89,7 +106,7 @@ const Navbar = () => {
                     `block px-4 py-3 mt-1 rounded-md text-sm font-semibold uppercase transition-colors ${
                       isActive
                         ? "bg-blue-800 text-white"
-                        : "text-blue-900 bg-gray-50 "
+                        : "text-blue-900 bg-gray-100"
                     }`
                   }
                 >
