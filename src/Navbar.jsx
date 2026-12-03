@@ -38,7 +38,7 @@ const Navbar = () => {
         scrolled ? "bg-white" : "bg-transparent"
       }`}
     >
-      <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav className="max-w-7xl mx-auto px-8 ">
         <div className="flex items-center justify-between h-30">
           {/* Logo */}
           <Link
@@ -81,7 +81,7 @@ const Navbar = () => {
           {/* Mobile Toggle Button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden text-blue-900 text-3xl p-2 rounded-md hover:bg-gray-100 transition-colors"
+            className="md:hidden text-blue-900 text-4xl  rounded-md hover:bg-gray-100 transition-colors"
             aria-label={isOpen ? "Close menu" : "Open menu"}
             aria-expanded={isOpen}
           >
@@ -91,7 +91,7 @@ const Navbar = () => {
 
         {/* Mobile Navigation */}
         <div
-          className={`md:hidden overflow-hidden transition-all p-4 rounded-md bg-white duration-300 ease-in-out ${
+          className={`md:hidden overflow-hidden transition-all px-4 rounded-md bg-white duration-300 ease-in-out ${
             isOpen ? "max-h-96 opacity-100 pb-5" : "max-h-0 opacity-0"
           }`}
         >
