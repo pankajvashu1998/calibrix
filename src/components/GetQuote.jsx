@@ -25,7 +25,7 @@ const GetQuote = () => {
 
   const [errors, setErrors] = useState({});
 
-  const whatsappNumber = "91XXXXXXXXXX";
+  const whatsappNumber = "917567575858";
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -130,244 +130,253 @@ Enquiry received from website.
         </div>
       </section>
 
-      {/* ================= ENQUIRY SECTION ================= */}
-      <section className="bg-gray-50  py-16 md:py-24 ">
-        <div className="max-w-7xl mx-auto px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-14 items-start">
-            {/* LEFT CONTENT */}
-            <div className="lg:col-span-2 pt-2">
-              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-4 leading-tight">
-                How Can We
-                <span className="text-blue-800"> Help You?</span>
-              </h2>
+      {/* ================= PROFESSIONAL ENQUIRY SECTION ================= */}
+      <section className="relative bg-linear-to-b from-white to-gray-50 py-16 md:py-24 overflow-hidden">
+        {/* Background Decoration */}
+        <div className="absolute top-20 right-0 w-72 h-72 bg-blue-100/40 blur-3xl rounded-full pointer-events-none"></div>
+        <div className="absolute bottom-0 left-0 w-72 h-72 bg-blue-50 blur-3xl rounded-full pointer-events-none"></div>
 
-              <p className="text-gray-500 mt-5 leading-relaxed text-sm md:text-base">
-                We believe every great project starts with a conversation. Send
-                us your enquiry and let's discuss how we can help you.
-              </p>
+        <div className="relative max-w-7xl mx-auto px-5 md:px-8">
+          {/* Main Grid */}
+          <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-10 items-stretch">
+            {/* LEFT CONTACT PANEL */}
+            <div className="lg:col-span-2 bg-[#102B50] rounded-3xl p-7 md:p-9 text-white relative overflow-hidden">
+              {/* Decorative Circles */}
+              <div className="absolute -top-16 -right-16 w-48 h-48 border border-white/10 rounded-full"></div>
+              <div className="absolute -top-8 -right-8 w-32 h-32 border border-white/10 rounded-full"></div>
+              <div className="absolute bottom-0 right-0 w-40 h-40 bg-blue-400/10 rounded-full blur-2xl"></div>
 
-              {/* Contact Info */}
-              <div className="mt-10 space-y-7">
-                <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 shrink-0 bg-blue-100 text-blue-800 rounded-xl flex items-center justify-center">
-                    <FiPhone size={21} />
-                  </div>
+              <div className="relative z-10">
+                <span className="text-blue-300 text-xs font-bold uppercase tracking-[0.2em]">
+                  Contact Information
+                </span>
 
-                  <div>
-                    <h3 className="font-bold text-gray-900">Call Us</h3>
-                    <p className="text-gray-500 text-sm mt-1">
-                      Have questions? Talk to our team.
-                    </p>
+                <h3 className="text-2xl md:text-3xl font-bold mt-4 leading-snug">
+                  We're Here To
+                  <span className="block text-blue-300">Help You.</span>
+                </h3>
+
+                <p className="text-blue-100/70 text-sm leading-relaxed mt-4">
+                  Reach out to us for calibration enquiries, service
+                  information, quotations or any technical assistance. We would
+                  be happy to help.
+                </p>
+
+                {/* Contact Details */}
+                <div className="mt-10 space-y-7">
+                  {/* Phone */}
+                  <a
+                    href="tel:+917567575858"
+                    className="flex items-start gap-4 group"
+                  >
+                    <div className="w-12 h-12 shrink-0 rounded-xl bg-white/10 border border-white/10 flex items-center justify-center text-blue-300 group-hover:bg-blue-600 group-hover:text-white transition-all duration-300">
+                      <FiPhone size={21} />
+                    </div>
+
+                    <div>
+                      <p className="text-blue-200/60 text-xs uppercase tracking-wider font-semibold">
+                        Call Us
+                      </p>
+                      <p className="text-white font-semibold mt-1 group-hover:text-blue-300 transition">
+                        +91-7567575858
+                      </p>
+                    </div>
+                  </a>
+
+                  {/* Email */}
+                  <a
+                    href="mailto:calibrix.calibration@gmail.com"
+                    className="flex items-start gap-4 group"
+                  >
+                    <div className="w-12 h-12 shrink-0 rounded-xl bg-white/10 border border-white/10 flex items-center justify-center text-blue-300 group-hover:bg-blue-600 group-hover:text-white transition-all duration-300">
+                      <FiMail size={21} />
+                    </div>
+
+                    <div className="min-w-0">
+                      <p className="text-blue-200/60 text-xs uppercase tracking-wider font-semibold">
+                        Email Us
+                      </p>
+                      <p className="text-white font-semibold mt-1 break-all group-hover:text-blue-300 transition">
+                        calibrix.calibration@gmail.com
+                      </p>
+                    </div>
+                  </a>
+
+                  {/* Response */}
+                  <div className="flex items-start gap-4">
+                    <div className="w-12 h-12 shrink-0 rounded-xl bg-white/10 border border-white/10 flex items-center justify-center text-blue-300">
+                      <FiClock size={21} />
+                    </div>
+
+                    <div>
+                      <p className="text-blue-200/60 text-xs uppercase tracking-wider font-semibold">
+                        Customer Support
+                      </p>
+                      <p className="text-white font-semibold mt-1">
+                        Quick & Reliable Assistance
+                      </p>
+                    </div>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 shrink-0 bg-blue-100 text-blue-800 rounded-xl flex items-center justify-center">
-                    <FiMail size={21} />
+                {/* WhatsApp Box */}
+                <div className="mt-10 p-5 rounded-2xl bg-white/10 border border-white/10">
+                  <div className="flex items-center gap-3">
+                    <div className="w-11 h-11 rounded-full bg-green-500 flex items-center justify-center text-white shrink-0">
+                      <FaWhatsapp size={24} />
+                    </div>
+
+                    <div>
+                      <h4 className="font-bold text-white">
+                        Connect on WhatsApp
+                      </h4>
+                      <p className="text-blue-100/60 text-xs mt-1">
+                        Have a quick question? Message us directly.
+                      </p>
+                    </div>
                   </div>
 
-                  <div>
-                    <h3 className="font-bold text-gray-900">Email Us</h3>
-                    <p className="text-gray-500 text-sm mt-1">
-                      Send us your queries anytime.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 shrink-0 bg-blue-100 text-blue-800 rounded-xl flex items-center justify-center">
-                    <FiClock size={21} />
-                  </div>
-
-                  <div>
-                    <h3 className="font-bold text-gray-900">Quick Response</h3>
-                    <p className="text-gray-500 text-sm mt-1">
-                      Our team will get back to you soon.
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              {/* WhatsApp Card */}
-              <div className="mt-12 bg-[#e8f7ee] border border-green-100 rounded-2xl p-6 flex items-center gap-4">
-                <div className="w-12 h-12 bg-green-500 text-white rounded-full flex items-center justify-center shrink-0">
-                  <FaWhatsapp size={25} />
-                </div>
-
-                <div>
-                  <h3 className="font-bold text-gray-900">Prefer WhatsApp?</h3>
-                  <p className="text-gray-600 text-sm mt-1">
-                    Send your enquiry directly through WhatsApp.
-                  </p>
+                  <a
+                    href="https://wa.me/917567575858"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-4 flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-green-500 hover:bg-green-600 text-white text-sm font-bold transition-all duration-300"
+                  >
+                    <FaWhatsapp size={19} />
+                    Chat With Us
+                    <FiArrowRight size={17} />
+                  </a>
                 </div>
               </div>
             </div>
 
-            {/* RIGHT FORM */}
-            <div className="lg:col-span-3">
-              <div className="bg-white rounded-2xl md:rounded-3xl border border-gray-200 shadow-xl shadow-gray-200/50 p-3 sm:p-10">
-                <div className="mb-8">
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900">
-                    Send Us an Enquiry
-                  </h2>
+            {/* RIGHT ENQUIRY FORM */}
+            <div className="lg:col-span-3 bg-white rounded-3xl border border-gray-200/80 shadow-[0_15px_60px_rgba(15,40,80,0.07)] p-6 sm:p-9 md:p-11">
+              {/* Form Header */}
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-9">
+                <div>
+                  <span className="text-blue-900 text-lg font-bold uppercase tracking-widest">
+                    Enquiry Form
+                  </span>
+
+                  <h3 className="text-2xl md:text-3xl font-bold text-gray-900 mt-2">
+                    Send Us a Message
+                  </h3>
 
                   <p className="text-gray-500 text-sm mt-2">
-                    Fill out the form below. We'll be happy to help.
+                    Fill in your details and we'll get back to you.
                   </p>
                 </div>
 
-                <form onSubmit={handleSubmit} noValidate>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    {/* NAME */}
-                    <div>
-                      <label className={labelClass}>Your Name *</label>
+                <div className="hidden sm:flex w-14 h-14 rounded-2xl bg-blue-50 text-blue-800 items-center justify-center">
+                  <FiMessageSquare size={27} />
+                </div>
+              </div>
 
-                      <div className="relative">
-                        <FiUser className="absolute left-4 top-4 text-gray-400" />
-
-                        <input
-                          type="text"
-                          name="name"
-                          value={formData.name}
-                          onChange={handleChange}
-                          placeholder="Enter your full name"
-                          className={`${inputClass} pl-11`}
-                        />
-                      </div>
-
-                      {errors.name && (
-                        <p className="text-red-500 text-xs mt-2">
-                          {errors.name}
-                        </p>
-                      )}
-                    </div>
-
-                    {/* PHONE */}
-                    <div>
-                      <label className={labelClass}>Mobile Number *</label>
-
-                      <div className="relative">
-                        <FiPhone className="absolute left-4 top-4 text-gray-400" />
-
-                        <input
-                          type="tel"
-                          name="phone"
-                          value={formData.phone}
-                          onChange={handleChange}
-                          maxLength={10}
-                          placeholder="Enter mobile number"
-                          className={`${inputClass} pl-11`}
-                        />
-                      </div>
-
-                      {errors.phone && (
-                        <p className="text-red-500 text-xs mt-2">
-                          {errors.phone}
-                        </p>
-                      )}
-                    </div>
-
-                    {/* EMAIL */}
-                    <div>
-                      <label className={labelClass}>
-                        Email Address
-                        <span className="text-gray-400 font-normal">
-                          {" "}
-                          (Optional)
-                        </span>
-                      </label>
-
-                      <div className="relative">
-                        <FiMail className="absolute left-4 top-4 text-gray-400" />
-
-                        <input
-                          type="email"
-                          name="email"
-                          value={formData.email}
-                          onChange={handleChange}
-                          placeholder="Enter your email"
-                          className={`${inputClass} pl-11`}
-                        />
-                      </div>
-                    </div>
-
-                    {/* ENQUIRY TYPE */}
-                    <div>
-                      <label className={labelClass}>Enquiry Type *</label>
-
-                      <select
-                        name="enquiryType"
-                        value={formData.enquiryType}
+              <form onSubmit={handleSubmit} noValidate>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-6">
+                  {/* NAME */}
+                  <div>
+                    <label className={labelClass}>Full Name *</label>
+                    <div className="relative mt-2">
+                      <FiUser className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400" />
+                      <input
+                        type="text"
+                        name="name"
+                        value={formData.name}
                         onChange={handleChange}
-                        className={inputClass}
-                      >
-                        <option value="">Select enquiry type</option>
-                        <option value="Wedding Invitation">
-                          Wedding Invitation
-                        </option>
-                        <option value="Digital Invitation">
-                          Digital Invitation
-                        </option>
-                        <option value="Engagement Invitation">
-                          Engagement Invitation
-                        </option>
-                        <option value="Birthday Invitation">
-                          Birthday Invitation
-                        </option>
-                        <option value="Other Enquiry">Other Enquiry</option>
-                      </select>
-
-                      {errors.enquiryType && (
-                        <p className="text-red-500 text-xs mt-2">
-                          {errors.enquiryType}
-                        </p>
-                      )}
+                        placeholder="Enter your full name"
+                        className={`${inputClass} pl-11`}
+                      />
                     </div>
+                    {errors.name && (
+                      <p className="text-red-500 text-xs mt-2">{errors.name}</p>
+                    )}
+                  </div>
 
-                    {/* MESSAGE */}
-                    <div className="md:col-span-2">
-                      <label className={labelClass}>Your Message *</label>
+                  {/* PHONE */}
+                  <div>
+                    <label className={labelClass}>Mobile Number *</label>
+                    <div className="relative mt-2">
+                      <FiPhone className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400" />
+                      <input
+                        type="tel"
+                        name="phone"
+                        value={formData.phone}
+                        onChange={handleChange}
+                        maxLength={10}
+                        placeholder="Enter 10-digit mobile number"
+                        className={`${inputClass} pl-11`}
+                      />
+                    </div>
+                    {errors.phone && (
+                      <p className="text-red-500 text-xs mt-2">
+                        {errors.phone}
+                      </p>
+                    )}
+                  </div>
 
-                      <div className="relative">
-                        <FiMessageSquare className="absolute left-4 top-4 text-gray-400" />
-
-                        <textarea
-                          name="message"
-                          rows="5"
-                          value={formData.message}
-                          onChange={handleChange}
-                          placeholder="Tell us how we can help you..."
-                          className={`${inputClass} pl-11 resize-none`}
-                        ></textarea>
-                      </div>
-
-                      {errors.message && (
-                        <p className="text-red-500 text-xs mt-2">
-                          {errors.message}
-                        </p>
-                      )}
+                  {/* EMAIL */}
+                  <div className="md:col-span-2">
+                    <label className={labelClass}>
+                      Email Address{" "}
+                      <span className="text-gray-400 font-normal">
+                        (Optional)
+                      </span>
+                    </label>
+                    <div className="relative mt-2">
+                      <FiMail className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400" />
+                      <input
+                        type="email"
+                        name="email"
+                        value={formData.email}
+                        onChange={handleChange}
+                        placeholder="Enter your email address"
+                        className={`${inputClass} pl-11`}
+                      />
                     </div>
                   </div>
 
-                  {/* SUBMIT BUTTON */}
-                  <button
-                    type="submit"
-                    className="w-full mt-8 bg-blue-900 hover:bg-blue-800 text-white font-bold py-4 px-6 rounded-xl flex items-center justify-center gap-3 transition-all duration-300 hover:shadow-lg hover:shadow-blue-900/20 group"
-                  >
-                    <FaWhatsapp size={21} />
-                    Submit Enquiry
-                    <FiArrowRight
-                      size={20}
-                      className="group-hover:translate-x-1 transition-transform"
-                    />
-                  </button>
+                  {/* MESSAGE */}
+                  <div className="md:col-span-2">
+                    <label className={labelClass}>Your Message *</label>
+                    <div className="relative mt-2">
+                      <FiMessageSquare className="absolute left-4 top-4 text-gray-400" />
+                      <textarea
+                        name="message"
+                        rows="5"
+                        value={formData.message}
+                        onChange={handleChange}
+                        placeholder="Please describe your enquiry or requirements..."
+                        className={`${inputClass} pl-11 resize-none`}
+                      ></textarea>
+                    </div>
+                    {errors.message && (
+                      <p className="text-red-500 text-xs mt-2">
+                        {errors.message}
+                      </p>
+                    )}
+                  </div>
+                </div>
 
-                  <p className="text-center text-xs text-gray-400 mt-5">
-                    By submitting this form, you agree to contact us through
-                    WhatsApp regarding your enquiry.
-                  </p>
-                </form>
-              </div>
+                {/* Submit Button */}
+                <button
+                  type="submit"
+                  className="w-full cursor-pointer mt-8 bg-blue-900 hover:bg-blue-800 text-white font-bold py-4 px-6 rounded-xl flex items-center justify-center gap-3 transition-all duration-300 hover:shadow-xl hover:shadow-blue-900/20 group"
+                >
+                  <FaWhatsapp size={21} />
+                  Submit Enquiry
+                  <FiArrowRight
+                    size={20}
+                    className="group-hover:translate-x-1 transition-transform"
+                  />
+                </button>
+
+                <p className="text-center text-xs text-gray-400 mt-5 leading-relaxed">
+                  By submitting this form, you agree to be contacted by our team
+                  regarding your enquiry through WhatsApp.
+                </p>
+              </form>
             </div>
           </div>
         </div>

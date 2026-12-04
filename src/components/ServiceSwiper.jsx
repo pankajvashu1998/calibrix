@@ -38,9 +38,9 @@ export default function ImageSlider() {
           </p>
 
           <div className="flex items-center justify-center gap-3 mt-6">
-            <span className="w-12 h-[2px] bg-blue-800"></span>
+            <span className="w-12 h-0.5 bg-blue-800"></span>
             <span className="w-2 h-2 rounded-full bg-blue-800"></span>
-            <span className="w-12 h-[2px] bg-blue-800"></span>
+            <span className="w-12 h-0.5 bg-blue-800"></span>
           </div>
         </div>
 
