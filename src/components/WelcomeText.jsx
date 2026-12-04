@@ -17,18 +17,18 @@ const WelcomText = () => {
   ];
 
   return (
-    <section className="w-full py-16 sm:py-20 lg:py-28 bg-white">
-      <div className="max-w-7xl mx-auto px-8">
-        <div className="">
-         
-          <div className="order-2 lg:order-1">
-            {/* Section Label */}
-            <div className="inline-flex items-center gap-2 mb-5">
-              <span className="text-cyan-700 font-bold text-xl uppercase tracking-[3px]">
-                About Our Company
-              </span>
-            </div>
+    <section className="w-full py-16  bg-white">
+      <div className="max-w-7xl text-left mx-auto px-8">
+        <div className="flex justify-between flex-col sm:flex-row gap-10">
+          <div className="order-1 overflow-hidden">
+            <img
+              src="/cali2.jpg"
+              alt="/cali2.jpg"
+              className="w-full h-full object-cover rounded-2xl shadow-lg"
+            />
+          </div>
 
+          <div className="order-2 lg:order-1">
             {/* Heading */}
             <h2 className="text-3xl sm:text-4xl  font-extrabold text-blue-950 leading-tight">
               Delivering Precision Through
@@ -50,12 +50,20 @@ const WelcomText = () => {
             </p>
 
             {/* Bottom CTA */}
-            <div className="flex flex-col sm:flex-row sm:items-center gap-6 my-10">
+            <div className="flex flex-col  w-full sm:flex-row sm:items-center gap-6 my-10">
               <Link
                 to="/about"
-                className="inline-flex items-center justify-center gap-3 px-7 py-4 bg-blue-900 text-white font-semibold rounded-md hover:bg-cyan-700 transition-all duration-300 hover:shadow-lg"
+                className="inline-flex  items-center justify-center gap-3 px-7 py-4 bg-blue-900 text-white font-semibold rounded-md hover:bg-cyan-700 transition-all duration-300 hover:shadow-lg"
               >
                 Know More About Us
+                <FiArrowRight size={18} />
+              </Link>
+
+              <Link
+                to="/enquiry"
+                className="inline-flex  items-center justify-center gap-3 px-7 py-4 bg-cyan-700 text-white font-semibold rounded-md hover:bg-blue-900 transition-all duration-300 hover:shadow-lg"
+              >
+                Enquiry Now
                 <FiArrowRight size={18} />
               </Link>
             </div>
