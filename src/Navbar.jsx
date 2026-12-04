@@ -117,7 +117,7 @@ const Navbar = () => {
           </ul>
 
           <Link
-            to="/contact"
+            to="/get-quote"
             onClick={closeMenu}
             className="mt-4 flex items-center justify-center gap-2 w-full py-3 bg-blue-900 text-white font-semibold text-sm rounded-md hover:bg-cyan-700 transition-colors"
           >
