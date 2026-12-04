@@ -136,8 +136,6 @@ Enquiry received from website.
           <div className="grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-14 items-start">
             {/* LEFT CONTENT */}
             <div className="lg:col-span-2 pt-2">
-              
-
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-4 leading-tight">
                 How Can We
                 <span className="text-blue-800"> Help You?</span>
