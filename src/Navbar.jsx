@@ -70,7 +70,7 @@ const Navbar = () => {
             </ul>
 
             <Link
-              to="/contact"
+              to="/get-quote"
               className="flex items-center gap-2 px-5 py-3 bg-blue-900 text-white text-sm font-semibold rounded-md hover:bg-cyan-700 transition-all duration-300 hover:shadow-lg"
             >
               Get Quote
