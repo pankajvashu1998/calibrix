@@ -101,7 +101,7 @@ Enquiry received from website.
         {/* Linear White Overlay */}
         <div className="absolute inset-0 bg-linear-to-r from-white via-white/80 to-transparent"></div>
 
-        <div className="relative max-w-7xl mx-auto px-8  py-16 md:py-28 mt-10">
+        <div className="relative max-w-7xl mx-auto px-8  py-16 md:py-28 mt-15">
           <div className="max-w-3xl">
             {/* Small Heading */}
             <span className="inline-block text-xs md:text-xl uppercase tracking-[0.20em] text-blue-800 font-bold mb-4">
