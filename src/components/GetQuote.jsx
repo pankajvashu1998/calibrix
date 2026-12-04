@@ -5,14 +5,10 @@ import {
   FiMail,
   FiMessageSquare,
   FiArrowRight,
-  FiMapPin,
   FiClock,
-  FiCheckCircle,
-  FiChevronRight,
 } from "react-icons/fi";
 
 import { FaWhatsapp } from "react-icons/fa";
-import { Link } from "react-router-dom";
 
 const GetQuote = () => {
   const [formData, setFormData] = useState({
@@ -54,10 +50,6 @@ const GetQuote = () => {
       newErrors.phone = "Enter a valid 10-digit mobile number";
     }
 
-    if (!formData.enquiryType) {
-      newErrors.enquiryType = "Please select an enquiry type";
-    }
-
     if (!formData.message.trim()) {
       newErrors.message = "Please enter your message";
     }
@@ -69,15 +61,10 @@ const GetQuote = () => {
     const whatsappMessage = `
 *NEW WEBSITE ENQUIRY*
 ━━━━━━━━━━━━━━━━━━
-
 *Name:* ${formData.name}
 *Mobile:* ${formData.phone}
 *Email:* ${formData.email || "Not provided"}
-*Enquiry Type:* ${formData.enquiryType}
-
-*Message:*
-${formData.message}
-
+*Message:* ${formData.message}
 ━━━━━━━━━━━━━━━━━━
 Enquiry received from website.
 `;
