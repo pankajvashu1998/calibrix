@@ -186,7 +186,7 @@ const WhyChooseUs = () => {
 
       {/* ================= FEATURES SECTION ================= */}
       <section className="py-16 sm:py-20  bg-[#e9edf0]">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 ">
+        <div className="max-w-7xl mx-auto px-8 ">
           {/* Section Heading */}
           <div className="text-center max-w-3xl mx-auto mb-14">
             <div className="flex justify-center items-center gap-3 mb-5">
