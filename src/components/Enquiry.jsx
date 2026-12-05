@@ -88,7 +88,7 @@ Enquiry from Website
       {/* Background Decoration */}
       <div className="absolute -top-20 -left-20 w-64 h-64 rounded-full border-30px border-blue-100/60 pointer-events-none"></div>
 
-      <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 relative z-10">
+      <div className="max-w-7xl mx-auto px-8  relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 ">
           {/* ================= LEFT CONTENT ================= */}
           <div>
@@ -141,7 +141,7 @@ Enquiry from Website
                     href="mailto:info@yourcompany.com"
                     className="text-blue-950 text-base sm:text-lg font-bold hover:text-cyan-700 transition-colors break-all"
                   >
-                      calibrix.calibration@gmail.com
+                    calibrix.calibration@gmail.com
                   </a>
                 </div>
               </div>
@@ -157,7 +157,7 @@ Enquiry from Website
                     Our Location
                   </p>
                   <p className="text-blue-950 text-base sm:text-lg font-bold">
-                   B-21, 2nd Floor, Sector-64, Noida - 201301 (Uttar Pradesh)
+                    B-21, 2nd Floor, Sector-64, Noida - 201301 (Uttar Pradesh)
                   </p>
                 </div>
               </div>
