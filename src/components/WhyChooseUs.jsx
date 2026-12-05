@@ -220,7 +220,7 @@ const WhyChooseUs = () => {
                   {feature.title}
                 </h3>
 
-                <p className="text-gray-600 leading-7 text-sm sm:text-base mt-4">
+                <p className="text-gray-600 leading-7  text-base mt-4">
                   {feature.description}
                 </p>
 
