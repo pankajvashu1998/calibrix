@@ -139,8 +139,8 @@ Enquiry received from website.
                 </span>
 
                 <h3 className="text-2xl md:text-3xl font-bold mt-4 leading-snug">
-                  We're Here To
-                  <span className="block text-blue-300">Help You.</span>
+                  We're Here To Help You.
+                 
                 </h3>
 
                 <p className="text-blue-100/70 text-sm leading-relaxed mt-4">

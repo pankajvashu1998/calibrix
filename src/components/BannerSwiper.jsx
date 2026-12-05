@@ -43,7 +43,7 @@ const BannerSwiper = () => {
           {/* Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 mt-9">
             <Link
-              to="/contact"
+              to="/get-quote"
               className="inline-flex items-center justify-center gap-3 px-7 py-4 bg-blue-900 text-white font-semibold rounded-md hover:bg-cyan-700 hover:shadow-xl transition-all duration-300"
             >
               Get a Quote
