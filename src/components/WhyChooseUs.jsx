@@ -69,7 +69,7 @@ const WhyChooseUs = () => {
           <div className="absolute -left-20 -bottom-40 sm:w-130 sm:h-130 h-80 w-80 border-40  border-cyan-400 rounded-full"></div>
         </div>
 
-        <div className="relative max-w-7xl text-center mx-auto px-5 sm:px-8  py-24 ">
+        <div className="relative max-w-7xl text-center mx-auto px-8  py-24 ">
           <div>
             <div className="flex items-center gap-3 mb-6 w-full">
               <span className="text-cyan-300 mx-auto text-xl font-bold tracking-[3px] uppercase">
@@ -109,7 +109,7 @@ const WhyChooseUs = () => {
 
       {/* ================= INTRODUCTION ================= */}
       <section className="py-16 sm:py-20 lg:py-24">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+        <div className="max-w-7xl mx-auto px-8 ">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
             {/* Left Content */}
             <div>
