@@ -60,7 +60,7 @@ const WelcomText = () => {
               </Link>
 
               <Link
-                to="/enquiry"
+                to="/get-quote"
                 className="inline-flex  items-center justify-center gap-3 px-7 py-4 bg-cyan-700 text-white font-semibold rounded-md hover:bg-blue-900 transition-all duration-300 hover:shadow-lg"
               >
                 Enquiry Now
