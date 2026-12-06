@@ -207,7 +207,7 @@ const About = () => {
             {/* IMAGE */}
             <div className="order-1 lg:order-2">
               <img
-                src="/images/mission.jpg"
+                src="/mission.jpg"
                 alt="Calibration professional working with precision instruments"
                 className="w-full h-75 md:h-105 object-cover rounded-xl shadow-lg"
               />
