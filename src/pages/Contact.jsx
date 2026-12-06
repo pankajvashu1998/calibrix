@@ -102,7 +102,7 @@ Enquiry from Website
               rgba(255,255,255,0.85) 45%,
               rgba(255,255,255,0.25) 100%
             ),
-            url('/cali5.jpg')
+            url('/mission.jpg')
           `,
         }}
         className="bg-slate-950 py-16 md:py-20 relative overflow-hidden"
