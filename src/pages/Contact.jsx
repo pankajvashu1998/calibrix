@@ -132,7 +132,7 @@ Enquiry from Website
 
       {/* ================= CONTACT DETAILS + FORM ================= */}
       <section className="py-16 md:py-24 bg-[#F5F8FC]">
-        <div className="max-w-7xl mx-auto px-6 md:px-10">
+        <div className="max-w-7xl mx-auto px-8 text-center sm:text-left">
           <div className="grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-14 items-start">
             {/* LEFT CONTACT INFORMATION */}
             <div className="lg:col-span-2">
@@ -154,7 +154,7 @@ Enquiry from Website
               {/* CONTACT CARDS */}
               <div className="mt-9 space-y-7">
                 {contactDetails.map((item, index) => (
-                  <div key={index} className="flex gap-4 items-start">
+                  <div key={index} className="flex gap-4 items-start text-left">
                     <div className="w-12 h-12 shrink-0 bg-white shadow-sm rounded-xl flex items-center justify-center text-cyan-700 text-xl">
                       {item.icon}
                     </div>
@@ -193,10 +193,7 @@ Enquiry from Website
                 <FiArrowUpRight size={19} />
               </a>
 
-              <div className="flex items-center gap-3 mt-7 text-gray-500 text-sm">
-                <FiClock className="text-cyan-700 text-lg" />
-                <span>Connect with our team for service enquiries.</span>
-              </div>
+             
             </div>
 
             {/* RIGHT SMALL ENQUIRY FORM */}
@@ -216,9 +213,9 @@ Enquiry from Website
                   </p>
                 </div>
 
-                <form onSubmit={handleSubmit} className="space-y-5">
+                <form onSubmit={handleSubmit} className="space-y-5 text-left">
                   {/* NAME + PHONE */}
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 text-left">
                     <div>
                       <label className="block text-sm font-semibold text-slate-700 mb-2">
                         Full Name *

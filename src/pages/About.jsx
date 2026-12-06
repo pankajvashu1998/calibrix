@@ -43,7 +43,7 @@ const About = () => {
 
       {/* ================= ABOUT COMPANY ================= */}
       <section className="py-16 ">
-        <div className="max-w-7xl mx-auto px-8">
+        <div className="max-w-7xl text-center sm:text-left mx-auto px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             {/* LEFT CONTENT */}
             <div>
@@ -75,14 +75,14 @@ const About = () => {
                 confidence in every measurement.
               </p>
 
-              <div className="mt-8 flex flex-wrap gap-3">
+              <div className="mt-8 grid grid-cols-3 gap-3">
                 {["Accuracy", "Quality", "Reliability"].map((item) => (
-                  <span
+                  <div
                     key={item}
-                    className="px-5 shadow py-2.5 bg-blue-100 text-blue-900 text-sm font-semibold rounded-md"
+                    className="px-5 flex items-center flex-col justify-center  shadow py-2.5 bg-blue-100 text-blue-900 text-sm font-semibold rounded-md"
                   >
                     ✓ {item}
-                  </span>
+                  </div>
                 ))}
               </div>
             </div>
@@ -110,7 +110,7 @@ const About = () => {
 
       {/* ================= VISION SECTION ================= */}
       <section className="py-16  bg-slate-100">
-        <div className="max-w-7xl mx-auto px-8">
+        <div className="max-w-7xl text-center sm:text-left mx-auto px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             {/* IMAGE */}
             <div className="relative">
@@ -160,7 +160,7 @@ const About = () => {
 
       {/* ================= MISSION SECTION ================= */}
       <section className="py-16 ">
-        <div className="max-w-7xl mx-auto px-8">
+        <div className="max-w-7xl text-center sm:text-left mx-auto px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             {/* CONTENT */}
             <div className="order-2 lg:order-1">
@@ -192,7 +192,7 @@ const About = () => {
                   "Maintaining transparency and customer satisfaction.",
                   "Continuously improving technical capabilities.",
                 ].map((item, index) => (
-                  <li key={index} className="flex items-start gap-3">
+                  <li key={index} className="flex items-start text-left gap-3">
                     <span className="shrink-0 w-8 h-8 rounded-full bg-blue-200 shadow text-blue-900 flex items-center justify-center text-sm font-bold">
                       ✓
                     </span>
