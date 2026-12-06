@@ -19,21 +19,21 @@ const About = () => {
           `,
         }}
       >
-        <div className="relative z-10 max-w-7xl mx-auto w-full px-8">
-          <div className="max-w-3xl mt-25">
+        <div className="relative z-10 max-w-7xl text-center mx-auto w-full px-8">
+          <div className="max-w-5xl mt-25 mx-auto">
             <h1 className="text-4xl sm:text-5xl  font-extrabold text-blue-950 leading-tight">
               Precision You Can Trust,
               <span className="text-cyan-700"> Quality You Deserve.</span>
             </h1>
 
-            <p className="mt-6 text-lg leading-8 text-slate-700 max-w-3xl">
+            <p className="mt-6 text-lg leading-8 text-slate-700 max-w-5xl">
               Delivering reliable calibration and measurement solutions with
               accuracy, consistency and technical excellence. We help industries
               maintain quality, compliance and confidence.
             </p>
 
-            <div className="mt-8 flex items-center gap-3">
-              <span className="text-lg font-semibold text-slate-700">
+            <div className="mt-8 flex items-center gap-3 ">
+              <span className="text-lg font-semibold text-slate-700 mx-auto">
                 Accuracy | Reliability | Excellence
               </span>
             </div>

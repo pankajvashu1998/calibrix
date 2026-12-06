@@ -5,6 +5,7 @@ import Navbar from "./Navbar";
 import Home from "./pages/Home";
 import GetQuote from "./components/GetQuote";
 import About from "./pages/About";
+import Contact from "./pages/Contact";
 const App = () => {
   return (
     <BrowserRouter>
@@ -13,6 +14,7 @@ const App = () => {
         <Route path="/" element={<Home />} />
         <Route path="/get-quote" element={<GetQuote />} />
         <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
       </Routes>
     </BrowserRouter>
   );
