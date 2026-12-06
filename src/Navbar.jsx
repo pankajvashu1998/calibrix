@@ -26,7 +26,7 @@ const Navbar = () => {
   ];
 
   const linkStyle = ({ isActive }) =>
-    `block uppercase font-semibold text-sm tracking-wide transition-colors duration-300 ${
+    `block uppercase font-semibold text-[14px] tracking-wide transition-colors duration-300 ${
       isActive ? "text-cyan-600" : "text-blue-900 hover:text-cyan-600"
     }`;
 
@@ -57,7 +57,7 @@ const Navbar = () => {
           <div className="hidden md:flex items-center gap-8">
             <ul className="flex items-center gap-8">
               {navTabs.map((item) => (
-                <li key={item.path}>
+                <li key={item.path} >
                   <NavLink
                     to={item.path}
                     end={item.path === "/"}
@@ -71,7 +71,7 @@ const Navbar = () => {
 
             <Link
               to="/get-quote"
-              className="flex items-center gap-2 px-5 py-3 bg-blue-900 text-white text-sm font-semibold rounded-md hover:bg-cyan-700 transition-all duration-300 hover:shadow-lg"
+              className="flex items-center gap-2 px-5 py-3 bg-blue-900 text-white text-[14px] font-semibold rounded-md hover:bg-cyan-700 transition-all duration-300 hover:shadow-lg"
             >
               Get Quote
               <FiArrowRight size={16} />

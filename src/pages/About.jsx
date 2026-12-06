@@ -33,7 +33,7 @@ const About = () => {
             </p>
 
             <div className="mt-8 flex items-center gap-3">
-              <span className="text-sm font-semibold text-slate-700">
+              <span className="text-lg font-semibold text-slate-700">
                 Accuracy | Reliability | Excellence
               </span>
             </div>

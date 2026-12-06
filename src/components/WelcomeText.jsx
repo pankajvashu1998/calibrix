@@ -36,14 +36,14 @@ const WelcomText = () => {
             </h2>
 
             {/* Description */}
-            <p className="text-gray-600 text-base sm:text-lg leading-8 mt-6">
+            <p className="text-gray-600 text-lg leading-8 mt-6">
               We are dedicated to providing reliable and accurate calibration
               solutions for industries, laboratories, and businesses. Our focus
               is to help organizations maintain measurement accuracy, improve
               operational efficiency, and support quality assurance.
             </p>
 
-            <p className="text-gray-600 text-base leading-8 mt-4">
+            <p className="text-gray-600 text-lg leading-8 mt-4">
               With a commitment to precision, technical expertise, and customer
               satisfaction, we aim to deliver dependable calibration services
               that meet the specific requirements of every client.
