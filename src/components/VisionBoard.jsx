@@ -3,13 +3,13 @@ import React from "react";
 const VisionBoard = () => {
   const directors = [
     {
-      name: "Rajendra Chaudhary",
-      role: "MANAGING DIRECTOR",
-      image: "/images/director1.jpg",
+      name: "Paras Rastogi",
+      role: "DIRECTOR",
+      image: "/director.jpeg",
     },
     {
-      name: "Jaynarayan Beniwal",
-      role: "DIRECTOR",
+      name: "Vishal Prajapati",
+      role: "CALIBRATION ENGINEER",
       image: "/images/director2.jpg",
     },
   ];
@@ -49,7 +49,7 @@ const VisionBoard = () => {
                 <img
                   src={director.image}
                   alt={director.name}
-                  className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                  className="w-full h-full object-contain object-top transition-transform duration-700 group-hover:scale-105"
                 />
               </div>
 
