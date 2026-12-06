@@ -10,7 +10,7 @@ const VisionBoard = () => {
     {
       name: "Vishal Prajapati",
       role: "CALIBRATION ENGINEER",
-      image: "/images/director2.jpg",
+      image: "/image.jpeg",
     },
   ];
 
