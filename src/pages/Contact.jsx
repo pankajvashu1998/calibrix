@@ -100,7 +100,7 @@ Enquiry from Website
               90deg,
               rgba(255,255,255,0.96) 0%,
               rgba(255,255,255,0.85) 45%,
-              rgba(255,255,255,0.25) 100%
+              rgba(255,255,255,0.50) 100%
             ),
             url('/mission.jpg')
           `,
@@ -116,7 +116,7 @@ Enquiry from Website
             Contact Our <span className="text-cyan-700">Experts</span>
           </h1>
 
-          <p className="text-slate-800 max-w-3xl mx-auto mt-5 leading-8 text-lg ">
+          <p className="text-slate-800 max-w-4xl mx-auto mt-5 leading-8 text-lg ">
             Have questions about calibration services or measurement solutions?
             Connect with our team for professional assistance and reliable
             support.
@@ -145,7 +145,7 @@ Enquiry from Website
                 <span className="text-cyan-700"> Requirements.</span>
               </h2>
 
-              <p className="text-gray-600 mt-5 leading-8">
+              <p className="text-gray-600 mt-5 leading-8 text-lg">
                 Whether you need instrument calibration, technical assistance or
                 service information, our team is ready to help you find the
                 right solution.
@@ -192,8 +192,6 @@ Enquiry from Website
                 Chat With Us
                 <FiArrowUpRight size={19} />
               </a>
-
-             
             </div>
 
             {/* RIGHT SMALL ENQUIRY FORM */}
