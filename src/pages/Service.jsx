@@ -582,7 +582,7 @@ const Services = () => {
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
-                <div className="flex gap-3 items-center">
+                <div className="flex gap-3 items-center justify-center sm:justify-start">
                   <div className="w-11 h-11 rounded-lg bg-cyan-50 flex items-center justify-center text-cyan-700 text-xl shrink-0">
                     <FiShield />
                   </div>
@@ -594,7 +594,7 @@ const Services = () => {
                   </div>
                 </div>
 
-                <div className="flex gap-3 items-center">
+                <div className="flex gap-3 items-center justify-center sm:justify-start">
                   <div className="w-11 h-11 rounded-lg bg-cyan-50 flex items-center justify-center text-cyan-700 text-xl shrink-0">
                     <FiTarget />
                   </div>
