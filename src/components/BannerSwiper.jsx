@@ -33,7 +33,7 @@ const BannerSwiper = () => {
           </h2>
 
           {/* Description */}
-          <p className="text-gray-700 text-sm sm:text-base md:text-lg leading-7 mt-5 max-w-4xl">
+          <p className="text-gray-700 text-lg sm:text-base md:text-lg leading-7 mt-5 max-w-4xl">
             We provide reliable calibration solutions for industrial
             instruments, measuring equipment, and testing devices, helping
             businesses maintain measurement accuracy, operational efficiency,

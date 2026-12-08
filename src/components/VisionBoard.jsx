@@ -64,7 +64,7 @@ const VisionBoard = () => {
                   {director.name}
                 </h3>
 
-                <span className="text-white text-xs md:text-sm font-semibold tracking-[1.5px] mt-2">
+                <span className="text-white text-xs md:text-lg font-semibold tracking-[1.5px] mt-2">
                   {director.role}
                 </span>
               </div>

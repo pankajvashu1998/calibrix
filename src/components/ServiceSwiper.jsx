@@ -23,7 +23,7 @@ export default function ImageSlider() {
       <div className="max-w-7xl px-8 mx-auto">
         {/* Heading */}
         <div className="text-center mb-10">
-          <span className="inline-block text-sm md:text-base font-bold uppercase tracking-[0.3em] text-blue-800 mb-3">
+          <span className="inline-block text-lg md:text-base font-bold uppercase tracking-[0.3em] text-blue-800 mb-3">
             Our Exclusive Gallery
           </span>
 
@@ -31,7 +31,7 @@ export default function ImageSlider() {
             Explore Our Beautiful Collection
           </h2>
 
-          <p className="text-gray-600 mt-4 text-sm md:text-lg max-w-4xl mx-auto leading-relaxed">
+          <p className="text-gray-600 mt-4 text-lg md:text-lg max-w-4xl mx-auto leading-relaxed">
             Discover a curated collection of beautiful designs, creative ideas,
             and inspiring moments. Explore our gallery and find the perfect
             inspiration for your special occasions.

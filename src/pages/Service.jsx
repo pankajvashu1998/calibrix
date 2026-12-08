@@ -494,7 +494,7 @@ const Services = () => {
         <div className="max-w-7xl mx-auto w-full px-8  pt-35 pb-20">
           <div className="max-w-4xl text-center sm:text-left">
             <div className="inline-flex items-center gap-3 mb-6">
-              <span className="text-cyan-700 font-bold text-sm sm:text-base tracking-[2px] uppercase">
+              <span className="text-cyan-700 font-bold text-lg sm:text-base tracking-[2px] uppercase">
                 Our Calibration Expertise
               </span>
             </div>
@@ -539,7 +539,7 @@ const Services = () => {
               ].map((item) => (
                 <div
                   key={item}
-                  className="flex items-center justify-center sm:justify-start gap-2 text-blue-950 font-semibold text-sm"
+                  className="flex items-center justify-center sm:justify-start gap-2 text-blue-950 font-semibold text-lg"
                 >
                   <FiCheckCircle className="text-cyan-600 shrink-0" />
                   {item}
@@ -557,7 +557,7 @@ const Services = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div>
               <div className="mb-5">
-                <span className="text-cyan-700 font-bold text-sm sm:text-base tracking-[2px] uppercase">
+                <span className="text-cyan-700 font-bold text-lg sm:text-base tracking-[2px] uppercase">
                   Calibration Solutions
                 </span>
               </div>
@@ -650,7 +650,7 @@ const Services = () => {
       <section className="py-16 sm:py-20 bg-gray-100">
         <div className="max-w-7xl mx-auto px-8 ">
           <div className="max-w-3xl mx-auto text-center mb-12">
-            <p className="text-cyan-700 font-bold tracking-[2px] uppercase text-sm sm:text-base mb-4">
+            <p className="text-cyan-700 font-bold tracking-[2px] uppercase text-lg sm:text-base mb-4">
               Why Choose Our Services
             </p>
 
@@ -679,7 +679,7 @@ const Services = () => {
                   {benefit.title}
                 </h3>
 
-                <p className="text-gray-600 group-hover:text-gray-300 text-sm leading-7 mt-4 transition-colors">
+                <p className="text-gray-600 group-hover:text-gray-300 text-lg leading-7 mt-4 transition-colors">
                   {benefit.description}
                 </p>
               </div>
@@ -698,7 +698,7 @@ const Services = () => {
           <div className="max-w-3xl mx-auto text-center mb-14">
             <div className="flex items-center justify-center gap-3 mb-5">
               <span className="w-10 h-1 bg-cyan-600"></span>
-              <span className="text-cyan-700 font-bold text-sm sm:text-base tracking-[2px] uppercase">
+              <span className="text-cyan-700 font-bold text-lg sm:text-base tracking-[2px] uppercase">
                 What We Offer
               </span>
               <span className="w-10 h-1 bg-cyan-600"></span>
@@ -739,11 +739,11 @@ const Services = () => {
                         {service.title}
                       </h3>
 
-                      <p className="text-cyan-200 font-semibold text-sm mt-2">
+                      <p className="text-cyan-200 font-semibold text-lg mt-2">
                         {service.subtitle}
                       </p>
 
-                      <p className="text-gray-300 text-sm sm:text-base leading-7 mt-3 max-w-4xl">
+                      <p className="text-gray-300 text-lg sm:text-base leading-7 mt-3 max-w-4xl">
                         {service.description}
                       </p>
                     </div>
@@ -762,7 +762,7 @@ const Services = () => {
                       Available Instruments & Equipment
                     </h4>
 
-                    <span className="text-xs sm:text-sm text-cyan-700 font-semibold bg-cyan-50 px-3 py-2 rounded-full whitespace-nowrap">
+                    <span className="text-xs sm:text-lg text-cyan-700 font-semibold bg-cyan-50 px-3 py-2 rounded-full whitespace-nowrap">
                       {service.groups.length} Groups
                     </span>
                   </div>
@@ -780,7 +780,7 @@ const Services = () => {
                               {String(groupIndex + 1).padStart(2, "0")}
                             </span>
 
-                            <h5 className="text-blue-950 font-bold text-sm sm:text-base">
+                            <h5 className="text-blue-950 font-bold text-lg sm:text-base">
                               {group.name}
                             </h5>
                           </div>
@@ -800,7 +800,7 @@ const Services = () => {
                               {group.instruments.map((instrument, i) => (
                                 <li
                                   key={i}
-                                  className="flex items-start gap-2 text-gray-600 text-sm leading-6"
+                                  className="flex items-start gap-2 text-gray-600 text-lg leading-6"
                                 >
                                   <FiCheckCircle
                                     className="text-cyan-600 shrink-0 mt-1"
@@ -818,7 +818,7 @@ const Services = () => {
                   </div>
 
                   <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mt-7 pt-6 border-t border-gray-100">
-                    <p className="text-gray-500 text-sm">
+                    <p className="text-gray-500 text-lg">
                       Need calibration for your instruments?
                     </p>
 
@@ -844,7 +844,7 @@ const Services = () => {
           <div className="text-center max-w-3xl mx-auto mb-14">
             <div className="flex justify-center items-center gap-3 mb-5">
               <span className="w-10 h-1 bg-cyan-600"></span>
-              <span className="text-cyan-700 text-sm sm:text-base font-bold tracking-[2px] uppercase">
+              <span className="text-cyan-700 text-lg sm:text-base font-bold tracking-[2px] uppercase">
                 Our Working Process
               </span>
               <span className="w-10 h-1 bg-cyan-600"></span>
@@ -878,7 +878,7 @@ const Services = () => {
                   {step.title}
                 </h3>
 
-                <p className="text-gray-600 text-sm leading-7 mt-3">
+                <p className="text-gray-600 text-lg leading-7 mt-3">
                   {step.description}
                 </p>
 
@@ -899,7 +899,7 @@ const Services = () => {
         <div className="relative max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-8">
             <div className="max-w-3xl">
-              <p className="text-cyan-300 font-bold text-sm tracking-[2px] uppercase mb-4">
+              <p className="text-cyan-300 font-bold text-lg tracking-[2px] uppercase mb-4">
                 Let's Work Together
               </p>
 
@@ -907,7 +907,7 @@ const Services = () => {
                 Need Reliable Calibration Services?
               </h2>
 
-              <p className="text-gray-300 text-base sm:text-lg leading-8 mt-5">
+              <p className="text-gray-300 text-lg leading-8 mt-5">
                 Get in touch with our team to discuss your instrument
                 calibration requirements and receive a service quotation.
               </p>
@@ -941,7 +941,7 @@ const Services = () => {
           <div className="text-center mb-12">
             <div className="flex items-center justify-center gap-3 mb-5">
               <span className="w-10 h-1 bg-cyan-600"></span>
-              <span className="text-cyan-700 text-sm sm:text-base font-bold tracking-[2px] uppercase">
+              <span className="text-cyan-700 text-base font-bold tracking-[2px] uppercase">
                 Frequently Asked Questions
               </span>
               <span className="w-10 h-1 bg-cyan-600"></span>
@@ -964,7 +964,7 @@ const Services = () => {
                 className="group bg-white border border-gray-200 rounded-xl p-5 sm:p-6 open:border-cyan-500 open:shadow-md transition-all duration-300"
               >
                 <summary className="flex items-center justify-between gap-4 cursor-pointer list-none">
-                  <span className="flex items-center gap-3 text-blue-950 font-bold text-sm sm:text-base">
+                  <span className="flex items-center gap-3 text-blue-950 font-bold text-lg sm:text-base">
                     <FiHelpCircle
                       className="text-cyan-600 shrink-0"
                       size={21}
@@ -976,7 +976,7 @@ const Services = () => {
                   <FiChevronDown className="text-cyan-700 text-xl shrink-0 group-open:rotate-180 transition-transform duration-300" />
                 </summary>
 
-                <p className="text-gray-600 text-sm sm:text-base leading-7 mt-5 pl-8">
+                <p className="text-gray-600 text-lg sm:text-base leading-7 mt-5 pl-8">
                   {faq.answer}
                 </p>
               </details>

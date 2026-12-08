@@ -79,7 +79,7 @@ const About = () => {
                 {["Accuracy", "Quality", "Reliability"].map((item) => (
                   <div
                     key={item}
-                    className="px-5 flex items-center flex-col justify-center  shadow py-2.5 bg-blue-100 text-blue-900 text-sm font-semibold rounded-md"
+                    className="px-5 flex items-center flex-col justify-center  shadow py-2.5 bg-blue-100 text-blue-900 text-lg font-semibold rounded-md"
                   >
                     ✓ {item}
                   </div>
@@ -99,7 +99,7 @@ const About = () => {
 
               <div className="absolute z-20 -bottom-5 left-5 md:-left-7 bg-blue-950 text-white p-5 md:p-7 rounded-lg shadow-lg">
                 <h3 className="text-2xl font-bold">Precision</h3>
-                <p className="text-sm mt-1 text-blue-100">
+                <p className="text-lg mt-1 text-blue-100">
                   In Every Measurement
                 </p>
               </div>
@@ -193,7 +193,7 @@ const About = () => {
                   "Continuously improving technical capabilities.",
                 ].map((item, index) => (
                   <li key={index} className="flex items-start text-left gap-3">
-                    <span className="shrink-0 w-8 h-8 rounded-full bg-blue-200 shadow text-blue-900 flex items-center justify-center text-sm font-bold">
+                    <span className="shrink-0 w-8 h-8 rounded-full bg-blue-200 shadow text-blue-900 flex items-center justify-center text-lg font-bold">
                       ✓
                     </span>
                     <span className="text-gray-600 leading-7 text-base">

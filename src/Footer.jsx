@@ -46,7 +46,7 @@ const Footer = () => {
               />
             </Link>
 
-            <p className="text-gray-300 text-sm leading-7">
+            <p className="text-gray-300 text-lg leading-7">
               CALIBRIX Calibration and Test Lab Pvt. Ltd. is committed to
               supporting measurement accuracy and reliable calibration solutions
               for industrial, laboratory and commercial applications.
@@ -82,7 +82,7 @@ const Footer = () => {
                 <li key={index}>
                   <Link
                     to={item.path}
-                    className="flex items-center gap-2 text-gray-300 text-sm hover:text-cyan-400 hover:translate-x-1 transition-all duration-300"
+                    className="flex items-center gap-2 text-gray-300 text-lg hover:text-cyan-400 hover:translate-x-1 transition-all duration-300"
                   >
                     <FiChevronRight className="text-cyan-500" />
                     {item.name}
@@ -104,7 +104,7 @@ const Footer = () => {
                 <li key={index}>
                   <Link
                     to="/service"
-                    className="flex items-center gap-2 text-gray-300 text-sm hover:text-cyan-400 hover:translate-x-1 transition-all duration-300"
+                    className="flex items-center gap-2 text-gray-300 text-lg hover:text-cyan-400 hover:translate-x-1 transition-all duration-300"
                   >
                     <FiChevronRight className="text-cyan-500 shrink-0" />
                     {service}
@@ -127,10 +127,10 @@ const Footer = () => {
                   <FiMapPin size={19} />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-white text-sm">
+                  <h4 className="font-semibold text-white text-lg">
                     Our Location
                   </h4>
-                  <p className="text-gray-300 text-sm leading-6 mt-1">
+                  <p className="text-gray-300 text-lg leading-6 mt-1">
                     B-21, 2nd Floor, Sector-64, Noida - 201301, Uttar Pradesh
                   </p>
                 </div>
@@ -141,10 +141,10 @@ const Footer = () => {
                   <FiPhone size={19} />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-white text-sm">
+                  <h4 className="font-semibold text-white text-lg">
                     Phone Number
                   </h4>
-                  <p className="text-gray-300 text-sm mt-1">
+                  <p className="text-gray-300 text-lg mt-1">
                     +91-7567575858
                   </p>
                 </div>
@@ -155,10 +155,10 @@ const Footer = () => {
                   <FiMail size={19} />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-white text-sm">
+                  <h4 className="font-semibold text-white text-lg">
                     Email Address
                   </h4>
-                  <p className="text-gray-300 text-sm mt-1 break-all">
+                  <p className="text-gray-300 text-lg mt-1 break-all">
                     calibrix.calibration@gmail.com
                   </p>
                 </div>
@@ -169,10 +169,10 @@ const Footer = () => {
                   <FiClock size={19} />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-white text-sm">
+                  <h4 className="font-semibold text-white text-lg">
                     Working Hours
                   </h4>
-                  <p className="text-gray-300 text-sm mt-1">
+                  <p className="text-gray-300 text-lg mt-1">
                     Monday - Saturday
                   </p>
                 </div>
@@ -185,20 +185,20 @@ const Footer = () => {
       {/* BOTTOM COPYRIGHT */}
       <div className="border-t border-white/10">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 py-6 flex flex-col md:flex-row items-center justify-between gap-4 text-center">
-          <p className="text-gray-400 text-xs sm:text-sm">
+          <p className="text-gray-400 text-xs sm:text-lg">
             © {new Date().getFullYear()}{" "}
             <span className="text-cyan-400 font-bold">CALIBRIX</span>. All
             Rights Reserved.
           </p>
 
-          {/* <p className="text-gray-400 text-xs sm:text-sm">
+          {/* <p className="text-gray-400 text-xs sm:text-lg">
             Designed & Developed by{" "}
             <span className="text-cyan-400 font-semibold"></span>
           </p> */}
 
           <Link
             to="/contact"
-            className="text-gray-400 text-xs sm:text-sm hover:text-cyan-400 transition"
+            className="text-gray-400 text-xs sm:text-lg hover:text-cyan-400 transition"
           >
             Get In Touch <FiArrowRight className="inline ml-1" />
           </Link>

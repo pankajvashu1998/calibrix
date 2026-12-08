@@ -117,7 +117,7 @@ Enquiry from Website
                 </div>
 
                 <div>
-                  <p className="text-gray-500 text-sm font-medium">
+                  <p className="text-gray-500 text-lg font-medium">
                     Have a Question? Call Us
                   </p>
                   <a
@@ -136,7 +136,7 @@ Enquiry from Website
                 </div>
 
                 <div>
-                  <p className="text-gray-500 text-sm font-medium">Email Us</p>
+                  <p className="text-gray-500 text-lg font-medium">Email Us</p>
                   <a
                     href="mailto:info@yourcompany.com"
                     className="text-blue-950 text-base sm:text-lg font-bold hover:text-cyan-700 transition-colors break-all"
@@ -153,7 +153,7 @@ Enquiry from Website
                 </div>
 
                 <div>
-                  <p className="text-gray-500 text-sm font-medium">
+                  <p className="text-gray-500 text-lg font-medium">
                     Our Location
                   </p>
                   <p className="text-blue-950 text-base sm:text-lg font-bold">
@@ -181,7 +181,7 @@ Enquiry from Website
             <div className="mb-8">
               <div className="flex items-center gap-2 text-cyan-700 mb-3">
                 <FiMessageCircle size={21} />
-                <span className="font-bold text-sm uppercase tracking-wider">
+                <span className="font-bold text-lg uppercase tracking-wider">
                   Send An Enquiry
                 </span>
               </div>
@@ -190,7 +190,7 @@ Enquiry from Website
                 Customer Enquiry Form
               </h3>
 
-              <p className="text-gray-500 text-sm mt-2">
+              <p className="text-gray-500 text-lg mt-2">
                 Fill in your details and our team will get in touch.
               </p>
             </div>
@@ -199,7 +199,7 @@ Enquiry from Website
               {/* Name & Phone */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <div>
-                  <label className="block text-sm font-semibold text-gray-700 mb-2">
+                  <label className="block text-lg font-semibold text-gray-700 mb-2">
                     Your Name *
                   </label>
 
@@ -216,7 +216,7 @@ Enquiry from Website
                 </div>
 
                 <div>
-                  <label className="block text-sm font-semibold text-gray-700 mb-2">
+                  <label className="block text-lg font-semibold text-gray-700 mb-2">
                     Phone Number *
                   </label>
 
@@ -238,7 +238,7 @@ Enquiry from Website
               {/* Email & Address */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <div>
-                  <label className="block text-sm font-semibold text-gray-700 mb-2">
+                  <label className="block text-lg font-semibold text-gray-700 mb-2">
                     Email Address *
                   </label>
 
@@ -255,7 +255,7 @@ Enquiry from Website
                 </div>
 
                 <div>
-                  <label className="block text-sm font-semibold text-gray-700 mb-2">
+                  <label className="block text-lg font-semibold text-gray-700 mb-2">
                     Address
                   </label>
 
@@ -273,7 +273,7 @@ Enquiry from Website
 
               {/* Message */}
               <div>
-                <label className="block text-sm font-semibold text-gray-700 mb-2">
+                <label className="block text-lg font-semibold text-gray-700 mb-2">
                   Your Message *
                 </label>
 
@@ -291,7 +291,7 @@ Enquiry from Website
 
               {/* Error */}
               {error && (
-                <p className="text-red-600 text-sm font-medium" role="alert">
+                <p className="text-red-600 text-lg font-medium" role="alert">
                   {error}
                 </p>
               )}

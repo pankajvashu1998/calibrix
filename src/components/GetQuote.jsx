@@ -79,7 +79,7 @@ Enquiry received from website.
   const inputClass =
     "w-full bg-white border border-gray-200 rounded-lg px-4 py-3.5 outline-none text-gray-800 placeholder:text-gray-400 focus:border-blue-800 focus:ring-2 focus:ring-blue-100 transition-all duration-300";
 
-  const labelClass = "block text-sm font-semibold text-gray-700 mb-2";
+  const labelClass = "block text-lg font-semibold text-gray-700 mb-2";
 
   return (
     <main className="w-full bg-white">
@@ -102,13 +102,13 @@ Enquiry received from website.
             </h1>
 
             {/* Description */}
-            <p className="text-gray-700 text-sm  md:text-lg mt-6 leading-relaxed ">
+            <p className="text-gray-700 text-lg  md:text-lg mt-6 leading-relaxed ">
               Every great relationship begins with a conversation. Whether you
               have a question, need more information, or are looking for the
               perfect solution, we're here to help.
             </p>
 
-            <p className="text-gray-600 text-sm md:text-lg mt-3 leading-relaxed ">
+            <p className="text-gray-600 text-lg md:text-lg mt-3 leading-relaxed ">
               Tell us what you're looking for, share your ideas, and let our
               team guide you with the right support. We look forward to hearing
               from you and making your experience truly special.
@@ -143,7 +143,7 @@ Enquiry received from website.
                  
                 </h3>
 
-                <p className="text-blue-100/70 text-sm leading-relaxed mt-4">
+                <p className="text-blue-100/70 text-lg leading-relaxed mt-4">
                   Reach out to us for calibration enquiries, service
                   information, quotations or any technical assistance. We would
                   be happy to help.
@@ -227,7 +227,7 @@ Enquiry received from website.
                     href="https://wa.me/917567575858"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-4 flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-green-500 hover:bg-green-600 text-white text-sm font-bold transition-all duration-300"
+                    className="mt-4 flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-green-500 hover:bg-green-600 text-white text-lg font-bold transition-all duration-300"
                   >
                     <FaWhatsapp size={19} />
                     Chat With Us
@@ -250,7 +250,7 @@ Enquiry received from website.
                     Send Us a Message
                   </h3>
 
-                  <p className="text-gray-500 text-sm mt-2">
+                  <p className="text-gray-500 text-lg mt-2">
                     Fill in your details and we'll get back to you.
                   </p>
                 </div>

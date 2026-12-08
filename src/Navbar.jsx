@@ -25,7 +25,7 @@ const Navbar = () => {
   ];
 
   const linkStyle = ({ isActive }) =>
-    `block uppercase font-semibold text-[13px] lg:text-sm tracking-wide transition-colors duration-300 ${
+    `block  font-semibold text-lg  tracking-wide transition-colors duration-300 ${
       isActive ? "text-cyan-600" : "text-blue-900 hover:text-cyan-600"
     }`;
 
@@ -103,7 +103,7 @@ const Navbar = () => {
 
             <Link
               to="/get-quote"
-              className="flex items-center gap-2 px-4 lg:px-5 py-3 bg-blue-900 text-white text-xs lg:text-sm font-semibold rounded-md hover:bg-cyan-700 transition-all duration-300 hover:shadow-lg whitespace-nowrap"
+              className="flex items-center gap-2 px-4 lg:px-5 py-3 bg-blue-900 text-white text-xs lg:text-lg font-semibold rounded-md hover:bg-cyan-700 transition-all duration-300 hover:shadow-lg whitespace-nowrap"
             >
               Get Quote
               <FiArrowRight size={16} />
@@ -137,7 +137,7 @@ const Navbar = () => {
                     end={item.path === "/"}
                     onClick={closeMenu}
                     className={({ isActive }) =>
-                      `block px-4 py-3 rounded-md text-sm font-semibold uppercase transition-colors ${
+                      `block px-4 py-3 rounded-md text-lg font-semibold uppercase transition-colors ${
                         isActive
                           ? "bg-blue-900 text-white"
                           : "text-blue-900 bg-gray-50 hover:bg-gray-100"
@@ -154,7 +154,7 @@ const Navbar = () => {
             <Link
               to="/get-quote"
               onClick={closeMenu}
-              className="mt-4 flex items-center justify-center gap-2 w-full py-3 bg-blue-900 text-white font-semibold text-sm rounded-md hover:bg-cyan-700 transition-colors"
+              className="mt-4 flex items-center justify-center gap-2 w-full py-3 bg-blue-900 text-white font-semibold text-lg rounded-md hover:bg-cyan-700 transition-colors"
             >
               Get Quote
               <FiArrowRight size={16} />

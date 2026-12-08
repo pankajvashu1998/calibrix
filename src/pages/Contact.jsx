@@ -168,12 +168,12 @@ Enquiry from Website
                         href={item.link}
                         target={index === 2 ? "_blank" : undefined}
                         rel={index === 2 ? "noopener noreferrer" : undefined}
-                        className="block text-slate-700 font-semibold text-sm md:text-base mt-1 hover:text-cyan-700 transition-colors break-words"
+                        className="block text-slate-700 font-semibold text-lg md:text-base mt-1 hover:text-cyan-700 transition-colors break-words"
                       >
                         {item.value}
                       </a>
 
-                      <p className="text-gray-500 text-sm mt-1">
+                      <p className="text-gray-500 text-lg mt-1">
                         {item.description}
                       </p>
                     </div>
@@ -198,7 +198,7 @@ Enquiry from Website
             <div className="lg:col-span-3">
               <div className="bg-white p-6 sm:p-9 md:p-10 rounded-2xl border border-gray-100 shadow-sm">
                 <div className="mb-7">
-                  <span className="text-cyan-700 font-bold text-sm uppercase tracking-[2px]">
+                  <span className="text-cyan-700 font-bold text-lg uppercase tracking-[2px]">
                     Send An Enquiry
                   </span>
 
@@ -206,7 +206,7 @@ Enquiry from Website
                     How Can We Help You?
                   </h3>
 
-                  <p className="text-gray-500 text-sm mt-2">
+                  <p className="text-gray-500 text-lg mt-2">
                     Share your details and our team will connect with you.
                   </p>
                 </div>
@@ -215,7 +215,7 @@ Enquiry from Website
                   {/* NAME + PHONE */}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 text-left">
                     <div>
-                      <label className="block text-sm font-semibold text-slate-700 mb-2">
+                      <label className="block text-lg font-semibold text-slate-700 mb-2">
                         Full Name *
                       </label>
 
@@ -232,7 +232,7 @@ Enquiry from Website
                     </div>
 
                     <div>
-                      <label className="block text-sm font-semibold text-slate-700 mb-2">
+                      <label className="block text-lg font-semibold text-slate-700 mb-2">
                         Mobile Number *
                       </label>
 
@@ -253,7 +253,7 @@ Enquiry from Website
 
                   {/* EMAIL */}
                   <div>
-                    <label className="block text-sm font-semibold text-slate-700 mb-2">
+                    <label className="block text-lg font-semibold text-slate-700 mb-2">
                       Email Address *
                     </label>
 
@@ -271,7 +271,7 @@ Enquiry from Website
 
                   {/* REQUIREMENT */}
                   <div>
-                    <label className="block text-sm font-semibold text-slate-700 mb-2">
+                    <label className="block text-lg font-semibold text-slate-700 mb-2">
                       Calibration Requirement *
                     </label>
 
@@ -289,7 +289,7 @@ Enquiry from Website
 
                   {/* ERROR */}
                   {error && (
-                    <p className="text-red-600 text-sm" role="alert">
+                    <p className="text-red-600 text-lg" role="alert">
                       {error}
                     </p>
                   )}
@@ -355,7 +355,7 @@ Enquiry from Website
               <div>
                 <h4 className="font-bold text-slate-900">Our Office Address</h4>
 
-                <p className="text-gray-600 text-sm mt-1">
+                <p className="text-gray-600 text-lg mt-1">
                   B-21, 2nd Floor, Sector-64, Noida - 201301, Uttar Pradesh
                 </p>
               </div>
@@ -365,7 +365,7 @@ Enquiry from Website
               href="https://www.google.com/maps/dir/?api=1&destination=21%2C+B+Block+Road%2C+Sector+64%2C+Noida%2C+Uttar+Pradesh+201309"
               target="_blank"
               rel="noopener noreferrer"
-              className="shrink-0 inline-flex items-center gap-2 px-5 py-3 bg-cyan-700 text-white font-bold text-sm rounded-lg hover:bg-blue-950 transition-all duration-300 shadow-sm"
+              className="shrink-0 inline-flex items-center gap-2 px-5 py-3 bg-cyan-700 text-white font-bold text-lg rounded-lg hover:bg-blue-950 transition-all duration-300 shadow-sm"
             >
               Get Directions
               <FiArrowUpRight size={18} />
