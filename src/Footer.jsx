@@ -144,9 +144,7 @@ const Footer = () => {
                   <h4 className="font-semibold text-white text-lg">
                     Phone Number
                   </h4>
-                  <p className="text-gray-300 text-lg mt-1">
-                    +91-7567575858
-                  </p>
+                  <p className="text-gray-300 text-lg mt-1">+91-7567575858</p>
                 </div>
               </div>
 
@@ -189,12 +187,13 @@ const Footer = () => {
             © {new Date().getFullYear()}{" "}
             <span className="text-cyan-400 font-bold">CALIBRIX</span>. All
             Rights Reserved.
+            <p className="text-gray-400 text-xs text-left">
+              Designed & Developed by{" "}
+              <a href="https://pankajvashu.vercel.app/" target="_blank" className="text-cyan-500">
+                Zenith Webzone
+              </a>
+            </p>
           </p>
-
-          {/* <p className="text-gray-400 text-xs sm:text-lg">
-            Designed & Developed by{" "}
-            <span className="text-cyan-400 font-semibold"></span>
-          </p> */}
 
           <Link
             to="/contact"
