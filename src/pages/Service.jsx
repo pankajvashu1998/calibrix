@@ -553,7 +553,7 @@ const Services = () => {
       {/* ================= INTRO SECTION ================= */}
 
       <section className="py-16 sm:py-20 lg:py-24">
-        <div className="max-w-7xl mx-auto px-8 ">
+        <div className="max-w-7xl text-center sm:text-left mx-auto px-8 ">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div>
               <div className="mb-5">
