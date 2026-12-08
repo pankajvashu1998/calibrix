@@ -215,7 +215,7 @@ const About = () => {
           </div>
         </div>
       </section>
-      <VisionBoard />
+      {/* <VisionBoard /> */}
     </div>
   );
 };
