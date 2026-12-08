@@ -1,9 +1,88 @@
 import React from "react";
 import VisionBoard from "../components/VisionBoard";
+import { Helmet } from "react-helmet-async";
 
 const About = () => {
   return (
     <div className="w-full overflow-hidden bg-white">
+      <Helmet>
+        {/* SEO TITLE */}
+        <title>About Us | CALIBRIX Calibration and Test Lab Pvt. Ltd.</title>
+
+        {/* META DESCRIPTION */}
+        <meta
+          name="description"
+          content="Learn about CALIBRIX Calibration and Test Lab Pvt. Ltd. We provide reliable industrial instrument calibration and measurement solutions focused on accuracy, quality and technical excellence."
+        />
+
+        {/* META KEYWORDS */}
+        <meta
+          name="keywords"
+          content="CALIBRIX, About CALIBRIX, Calibration Services, Industrial Calibration, Instrument Calibration, Calibration Laboratory, Pressure Calibration, Temperature Calibration, Electrical Calibration, Dimensional Calibration, Measurement Accuracy, Calibration Company India"
+        />
+
+        {/* ROBOTS */}
+        <meta name="robots" content="index, follow, max-image-preview:large" />
+
+        <meta
+          name="author"
+          content="CALIBRIX Calibration and Test Lab Pvt. Ltd."
+        />
+
+        {/* CANONICAL URL */}
+        <link rel="canonical" href="https://yourdomain.com/about" />
+
+        {/* OPEN GRAPH */}
+        <meta property="og:type" content="website" />
+        <meta
+          property="og:title"
+          content="About Us | CALIBRIX Calibration and Test Lab"
+        />
+        <meta
+          property="og:description"
+          content="Discover CALIBRIX, our vision, mission and commitment to professional calibration services and measurement accuracy."
+        />
+        <meta property="og:url" content="https://yourdomain.com/about" />
+        <meta property="og:image" content="https://yourdomain.com/logo.png" />
+        <meta property="og:site_name" content="CALIBRIX" />
+
+        {/* TWITTER */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta
+          name="twitter:title"
+          content="About CALIBRIX | Calibration and Test Lab"
+        />
+        <meta
+          name="twitter:description"
+          content="Professional industrial calibration and measurement solutions focused on precision, accuracy and reliability."
+        />
+        <meta name="twitter:image" content="https://yourdomain.com/logo.png" />
+
+        {/* ORGANIZATION SCHEMA */}
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            name: "CALIBRIX Calibration and Test Lab Pvt. Ltd.",
+            url: "https://yourdomain.com",
+            logo: "https://yourdomain.com/logo.png",
+            description:
+              "Professional calibration and measurement solutions for industrial instruments and laboratory equipment.",
+          })}
+        </script>
+
+        {/* ABOUT PAGE SCHEMA */}
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "AboutPage",
+            name: "About CALIBRIX Calibration and Test Lab",
+            url: "https://yourdomain.com/about",
+            description:
+              "Learn about CALIBRIX, our vision, mission and commitment to measurement accuracy and calibration excellence.",
+          })}
+        </script>
+      </Helmet>
       {/* ================= HERO BANNER ================= */}
       <section
         className="relative py-15  flex items-center bg-cover bg-center"

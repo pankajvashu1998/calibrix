@@ -7,6 +7,7 @@ import {
   FiSend,
   FiClock,
 } from "react-icons/fi";
+import { Helmet } from "react-helmet-async";
 import { FaWhatsapp } from "react-icons/fa";
 
 const Contact = () => {
@@ -92,6 +93,77 @@ Enquiry from Website
 
   return (
     <main className="bg-white overflow-hidden">
+      <Helmet>
+        {/* SEO TITLE */}
+        <title>Contact Us | CALIBRIX Calibration and Test Lab Pvt. Ltd.</title>
+
+        {/* META DESCRIPTION */}
+        <meta
+          name="description"
+          content="Contact CALIBRIX Calibration and Test Lab Pvt. Ltd. for professional industrial instrument calibration services. Get in touch for calibration enquiries, quotations and technical support."
+        />
+
+        {/* META KEYWORDS */}
+        <meta
+          name="keywords"
+          content="Contact CALIBRIX, Calibration Services Contact, Calibration Enquiry, Calibration Quotation, Industrial Calibration Company, Instrument Calibration India, Calibration Lab, Pressure Calibration, Temperature Calibration, Electrical Calibration, Laboratory Equipment Calibration"
+        />
+
+        {/* ROBOTS */}
+        <meta name="robots" content="index, follow, max-image-preview:large" />
+
+        <meta
+          name="author"
+          content="CALIBRIX Calibration and Test Lab Pvt. Ltd."
+        />
+
+        {/* CANONICAL URL */}
+        <link rel="canonical" href="https://yourdomain.com/contact" />
+
+        {/* OPEN GRAPH */}
+        <meta property="og:type" content="website" />
+        <meta
+          property="og:title"
+          content="Contact Us | CALIBRIX Calibration and Test Lab"
+        />
+        <meta
+          property="og:description"
+          content="Get in touch with CALIBRIX for reliable calibration services, technical enquiries and professional measurement solutions."
+        />
+        <meta property="og:url" content="https://yourdomain.com/contact" />
+        <meta property="og:image" content="https://yourdomain.com/logo.png" />
+        <meta property="og:site_name" content="CALIBRIX" />
+
+        {/* TWITTER */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta
+          name="twitter:title"
+          content="Contact CALIBRIX | Calibration Services"
+        />
+        <meta
+          name="twitter:description"
+          content="Contact CALIBRIX for industrial instrument calibration, measurement solutions and quotation enquiries."
+        />
+        <meta name="twitter:image" content="https://yourdomain.com/logo.png" />
+
+        {/* CONTACT PAGE SCHEMA */}
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "ContactPage",
+            name: "Contact CALIBRIX Calibration and Test Lab Pvt. Ltd.",
+            url: "https://yourdomain.com/contact",
+            description:
+              "Contact CALIBRIX for industrial calibration services, technical support and calibration quotations.",
+            mainEntity: {
+              "@type": "Organization",
+              name: "CALIBRIX Calibration and Test Lab Pvt. Ltd.",
+              url: "https://yourdomain.com",
+              logo: "https://yourdomain.com/logo.png",
+            },
+          })}
+        </script>
+      </Helmet>
       {/* ================= CONTACT HEADER ================= */}
       <section
         style={{

@@ -8,6 +8,7 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Services from "./pages/Service";
 import Footer from "./Footer";
+import { Helmet } from "react-helmet-async";
 const App = () => {
   return (
     <BrowserRouter>

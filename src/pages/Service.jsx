@@ -1,6 +1,6 @@
 import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
-
+import { Helmet } from "react-helmet-async";
 import {
   FiArrowRight,
   FiCheckCircle,
@@ -475,6 +475,98 @@ const Services = () => {
 
   return (
     <main className="w-full bg-white overflow-hidden">
+      <Helmet>
+        {/* SEO TITLE */}
+        <title>
+          Calibration Services | Industrial Instrument Calibration | CALIBRIX
+        </title>
+
+        {/* META DESCRIPTION */}
+        <meta
+          name="description"
+          content="Explore CALIBRIX industrial calibration services for pressure, temperature, electrical, dimensional, humidity, mass and weighing instruments. Contact us for reliable calibration solutions and quotations."
+        />
+
+        {/* META KEYWORDS */}
+        <meta
+          name="keywords"
+          content="Calibration Services, Industrial Calibration Services, Instrument Calibration, Pressure Calibration, Temperature Calibration, Electrical Calibration, Dimensional Calibration, Humidity Calibration, Mass Calibration, Weighing Scale Calibration, Laboratory Calibration, Calibration Company India, CALIBRIX"
+        />
+
+        {/* ROBOTS */}
+        <meta name="robots" content="index, follow, max-image-preview:large" />
+
+        <meta
+          name="author"
+          content="CALIBRIX Calibration and Test Lab Pvt. Ltd."
+        />
+
+        {/* CANONICAL URL */}
+        <link rel="canonical" href="https://yourdomain.com/service" />
+
+        {/* OPEN GRAPH */}
+        <meta property="og:type" content="website" />
+
+        <meta
+          property="og:title"
+          content="Industrial Calibration Services | CALIBRIX"
+        />
+
+        <meta
+          property="og:description"
+          content="Discover professional pressure, temperature, electrical, dimensional and other industrial instrument calibration services offered by CALIBRIX."
+        />
+
+        <meta property="og:url" content="https://yourdomain.com/service" />
+
+        <meta property="og:image" content="https://yourdomain.com/logo.png" />
+
+        <meta property="og:site_name" content="CALIBRIX" />
+
+        {/* TWITTER CARD */}
+        <meta name="twitter:card" content="summary_large_image" />
+
+        <meta name="twitter:title" content="Calibration Services | CALIBRIX" />
+
+        <meta
+          name="twitter:description"
+          content="Reliable industrial instrument calibration services for measurement accuracy, quality and dependable performance."
+        />
+
+        <meta name="twitter:image" content="https://yourdomain.com/logo.png" />
+
+        {/* SERVICE PAGE SCHEMA */}
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            name: "Calibration Services",
+            url: "https://yourdomain.com/service",
+            description:
+              "Explore industrial instrument calibration services including pressure, temperature, electrical, dimensional, humidity and mass calibration.",
+            mainEntity: {
+              "@type": "ItemList",
+              itemListElement: [
+                "Temperature Calibration",
+                "Pressure Calibration",
+                "Electrical Calibration",
+                "Dimensional Calibration",
+                "Humidity Calibration",
+                "Mass and Weighing Calibration",
+              ].map((service, index) => ({
+                "@type": "ListItem",
+                position: index + 1,
+                name: service,
+              })),
+            },
+            provider: {
+              "@type": "Organization",
+              name: "CALIBRIX Calibration and Test Lab Pvt. Ltd.",
+              url: "https://yourdomain.com",
+            },
+          })}
+        </script>
+      </Helmet>
       {/* ================= HERO SECTION ================= */}
 
       <section
