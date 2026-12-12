@@ -623,18 +623,18 @@ const Services = () => {
               </a>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 mt-12 max-w-2xl">
-              {[
-                "Mechanical Calibration",
-                "Thermal Calibration",
-                "Electrical & Optical",
-              ].map((item) => (
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-5 mt-12">
+              {services?.map((value, idx) => (
                 <div
-                  key={item}
-                  className="flex items-center justify-center sm:justify-start gap-2 text-blue-950 font-semibold text-lg"
+                  key={idx}
+                  className="flex items-center justify-center sm:justify-start w-full gap-2 text-blue-950 font-semibold text-sm bg-blue-600/20 text-center  rounded-sm shadow-sm border border-blue-200 hover:scale-105 duration-300 hover:bg-blue-500/40"
                 >
-                  <FiCheckCircle className="text-cyan-600 shrink-0" />
-                  {item}
+                  <a
+                    href={`#${value.id}`}
+                    className="flex py-2 px-3 text-center"
+                  >
+                    {value.title}
+                  </a>
                 </div>
               ))}
             </div>

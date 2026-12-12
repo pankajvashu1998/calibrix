@@ -40,21 +40,36 @@ const Navbar = () => {
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* MAIN NAVBAR */}
         <div className="flex items-center justify-between h-20 sm:h-24 lg:h-28 gap-4">
-          {/* LOGO */}
-          <Link
-            to="/"
-            onClick={closeMenu}
-            className="flex items-center shrink-0"
-          >
-            <img
-              src="/logo.png"
-              alt="Calibrix Logo"
-              className="w-16 h-16 sm:w-20 sm:h-20 lg:w-24 lg:h-24 object-contain"
-            />
-          </Link>
+          <div className="flex items-center justify-center gap-3">
+            {/* LOGO */}
+            <Link
+              to="/"
+              onClick={closeMenu}
+              className="flex items-center shrink-0"
+            >
+              <img
+                src="/logo.png"
+                alt="Calibrix Logo"
+                className=" w-20 h-20 lg:w-30 lg:h-30 object-contain"
+              />
+            </Link>
+
+            {/* LOGO */}
+            <Link
+              to="/"
+              onClick={closeMenu}
+              className="flex items-center justify-center flex-col shrink-0"
+            >
+              <img
+                src="/nabl(2).png"
+                alt="/nabl(2).png"
+                className=" w-20 h-20 lg:w-26 lg:h-26 object-contain"
+              />
+            </Link>
+          </div>
 
           {/* CONTACT MARQUEE - LARGE SCREENS */}
-          <section className="hidden xl:block flex-1 min-w-0 mx-6 overflow-hidden text-blue-950">
+          {/* <section className="hidden xl:block flex-1 min-w-0 mx-6 overflow-hidden text-blue-950">
             <marquee behavior="scroll" direction="left" scrollamount="5">
               <div className="flex items-center gap-6 text-lg font-medium whitespace-nowrap">
                 <a
@@ -83,7 +98,7 @@ const Navbar = () => {
                 </span>
               </div>
             </marquee>
-          </section>
+          </section> */}
 
           {/* DESKTOP NAVIGATION */}
           <div className="hidden md:flex items-center gap-5 lg:gap-7 xl:gap-8">
