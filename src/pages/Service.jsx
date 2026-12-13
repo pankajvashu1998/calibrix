@@ -583,14 +583,8 @@ const Services = () => {
           `,
         }}
       >
-        <div className="max-w-7xl mx-auto w-full px-8  pt-35 pb-20">
-          <div className="max-w-4xl text-center sm:text-left">
-            <div className="inline-flex items-center gap-3 mb-6">
-              <span className="text-cyan-700 font-bold text-lg sm:text-base tracking-[2px] uppercase">
-                Our Calibration Expertise
-              </span>
-            </div>
-
+        <div className="max-w-7xl text-center mx-auto w-full px-8  pt-35 pb-20">
+          <div className="max-w-5xl text-center mx-auto">
             <h1 className="text-4xl sm:text-5xl  font-extrabold text-blue-950 leading-tight">
               Professional Calibration Services
               <span className="block text-cyan-700 mt-2">
@@ -598,14 +592,14 @@ const Services = () => {
               </span>
             </h1>
 
-            <p className="text-gray-700 text-base sm:text-lg lg:text-xl leading-8 mt-7 max-w-3xl">
+            <p className="text-gray-700 text-center text-base sm:text-lg lg:text-xl leading-8 mt-7 ">
               Reliable industrial calibration solutions for mechanical, thermal,
               electro-technical and optical measuring instruments. Supporting
               measurement accuracy, equipment reliability and quality
               requirements.
             </p>
 
-            <div className="flex flex-col sm:flex-row gap-4 mt-9 justify-center sm:justify-start">
+            <div className="flex flex-col sm:flex-row gap-4 mt-9 justify-center ">
               <Link
                 to="/contact"
                 className="inline-flex items-center justify-center gap-3 px-7 py-4 bg-cyan-600 hover:bg-cyan-700 text-white font-bold rounded-md transition-all duration-300 shadow-lg shadow-cyan-900/10"
@@ -627,7 +621,7 @@ const Services = () => {
               {services?.map((value, idx) => (
                 <div
                   key={idx}
-                  className="flex items-center justify-center sm:justify-start w-full gap-2 text-blue-950 font-semibold text-sm bg-blue-600/20 text-center  rounded-sm shadow-sm border border-blue-200 hover:scale-105 duration-300 hover:bg-blue-500/40"
+                  className="flex items-center justify-center sm:justify-start w-full gap-2 text-white font-semibold text-sm bg-blue-950 text-center  rounded-sm shadow-sm border border-blue-200 hover:scale-105 duration-300 hover:bg-cyan-700"
                 >
                   <a
                     href={`#${value.id}`}

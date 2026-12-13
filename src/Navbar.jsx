@@ -63,7 +63,7 @@ const Navbar = () => {
               <img
                 src="/nabl(2).png"
                 alt="/nabl(2).png"
-                className=" w-20 h-20 lg:w-26 lg:h-26 object-contain"
+                className=" w-15 h-15 lg:w-22.5 lg:h-22.5 object-contain"
               />
             </Link>
           </div>
