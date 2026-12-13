@@ -8,10 +8,11 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Services from "./pages/Service";
 import Footer from "./Footer";
-import { Helmet } from "react-helmet-async";
+import ScrollToTop from "./components/ScrollTop";
 const App = () => {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />

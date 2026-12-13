@@ -183,17 +183,21 @@ const Footer = () => {
       {/* BOTTOM COPYRIGHT */}
       <div className="border-t border-white/10">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 py-6 flex flex-col md:flex-row items-center justify-between gap-4 text-center">
-          <p className="text-gray-400 text-xs sm:text-lg">
+          <div className="text-gray-400 text-xs sm:text-lg">
             © {new Date().getFullYear()}{" "}
             <span className="text-cyan-400 font-bold">CALIBRIX</span>. All
             Rights Reserved.
             <p className="text-gray-400 text-xs text-left">
               Designed & Developed by{" "}
-              <a href="https://pankajvashu.vercel.app/" target="_blank" className="text-cyan-500">
+              <a
+                href="https://pankajvashu.vercel.app/"
+                target="_blank"
+                className="text-cyan-500"
+              >
                 Zenith Webzone
               </a>
             </p>
-          </p>
+          </div>
 
           <Link
             to="/contact"
