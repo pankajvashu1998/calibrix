@@ -5,6 +5,7 @@ import ImageSlider from "../components/ServiceSwiper";
 import WhyChooseUs from "../components/WhyChooseUs";
 import EnquirySection from "../components/Enquiry";
 import { Helmet } from "react-helmet-async";
+import OurClients from "../components/OurClient";
 const Home = () => {
   return (
     <div>
@@ -76,7 +77,9 @@ const Home = () => {
         </script>
       </Helmet>
       <CalibrationSlider />
+
       <WelcomText />
+      <OurClients />
       <ImageSlider />
       <WhyChooseUs />
       <EnquirySection />
